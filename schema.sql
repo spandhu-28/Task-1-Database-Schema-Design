@@ -1,6 +1,4 @@
 -- Library Management System Schema
--- SQL Developer Internship – Task 1
-
 -- Members table
 CREATE TABLE Members (
     member_id INTEGER NOT NULL,
@@ -31,3 +29,4 @@ CREATE TABLE Borrow (
     FOREIGN KEY (member_id) REFERENCES Members(member_id),
     FOREIGN KEY (book_id) REFERENCES Books(book_id)
 );
+
